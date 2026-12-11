@@ -1,4 +1,4 @@
-# Norber Theme 2.1
+# Norber Theme 2.2
 
 Theme for [Sublime Text](https://www.sublimetext.com) and [Sublime Merge](https://www.sublimemerge.com)
 
@@ -80,6 +80,10 @@ For **Sublime Merge**:
 To reduce the loading time, zip the theme contents to a package file **NorberTheme.sublime-package** and put it into the **Installed Packages** folder
 
 ## Changelog
+### 2.2
+- unified reference label colors for worktree rows (standard and *light* labels)
+- unified the label color of the expanded tree row in the location bar
+
 ### 2.1
 - normalized visibility and style for hunk buttons, normal and hazard (confirm)
 

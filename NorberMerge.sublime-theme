@@ -76,6 +76,7 @@
 
   // Sidebar
   "sidebar_heading_fg": "hsl(200, 50%, 75%)",
+  "sidebar_row_expanded_fg": "var(sidebar_heading_fg)",
 
   // Location Bar
   "submodule_stat_bg": "var(orange)",
@@ -1542,6 +1543,12 @@
   },
   {
     "class": "location_bar_annotation",
+    "font.face": "var(font_face)",
+    "font.size": "var(font_size)",
+    "fg": "var(foreground)",
+  },
+  {
+    "class": "location_bar_light_annotation",
     "font.face": "var(font_face)",
     "font.size": "var(font_size)",
     "fg": "var(foreground)",
